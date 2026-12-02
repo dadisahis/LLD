@@ -1,4 +1,4 @@
-from entities.Models import *
+from machinecoding.parkingLot.v1.entities.Models import *
 class ParkingManager:
     def __init__(self, parking_lot):
         self.parking_lot = parking_lot

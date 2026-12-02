@@ -1,6 +1,6 @@
 
-from entities.Models import *
-from ParkingManager import ParkingManager
+from machinecoding.parkingLot.v1.entities.Models import *
+from machinecoding.parkingLot.v1.ParkingManager import ParkingManager
 def main():
     lot = ParkingLot()
 
